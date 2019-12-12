@@ -26,3 +26,4 @@ Microsoft SQL Server
 
 ### Architecture
 The app will be a multitenant application with a multitenant database.
+The backend will be an API and the frontend will be a PWA
