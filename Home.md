@@ -14,6 +14,7 @@ After some research and factoring in personal experience and skills I have settl
 * ASP.NET Core
 * Entity Framework Core
 * Angular 8
+* Angular Material
 
 ### Languages and Styling
 * C#
