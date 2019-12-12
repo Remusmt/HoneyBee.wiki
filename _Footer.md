@@ -1,4 +1,4 @@
 
 ***
 
-`<center>`_## HoneyBee_`</center>`
+<h2><i>HoneyBee</i></h2>
