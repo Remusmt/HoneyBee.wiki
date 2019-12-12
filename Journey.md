@@ -1,5 +1,5 @@
 ## Building a SaaS
-I aspire to be a great developer and entrepreneur. Build a SaaS looks like the best way to quench my thirst(s) and at the same time add value to society.
+I aspire to be a great developer and entrepreneur. Building a SaaS looks like the best way to quench my thirst(s) and at the same time add value to society.
 
 So for others with similar interests, I'm documenting my journey here.
 
