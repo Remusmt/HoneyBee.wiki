@@ -5,6 +5,6 @@ So for others with similar interests, I'm documenting my journey here.
 
 ### About myself
 My Name is Remus T Muthomi
-I have been developing desktop applications with VB.Net for over five years. In 2017 October I was introduced to web development using ASP.Net MVC, and AngularJs. I also had to learn C#. It was baptism with fire but I loved the process. I now want to consolidate these previous experiences into a SaaS.
+I have been developing desktop applications with VB.Net for over five years. In 2017 October I was introduced to web development using ASP.Net MVC, and AngularJs. I also had to learn C#. It was baptism with fire but I loved the process. I want to consolidate these previous experiences into a SaaS.
 
   
